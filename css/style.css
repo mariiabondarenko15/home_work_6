@@ -1,0 +1,31 @@
+table {
+    border-collapse: collapse;
+    width: 600px;
+    height: 800px;
+}
+
+td {
+    border: 6px solid black;
+    width: 100px;
+    height: 100px;
+}
+
+.red {
+    background-color: red;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.black {
+    background-color: black;
+}
+
+.size {
+    width: 5%;
+}
